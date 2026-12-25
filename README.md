@@ -1,12 +1,8 @@
 ### Hi there! <img src="https://emojis.slackmojis.com/emojis/images/1536351075/4594/blob-wave.gif" width="25"/>
 
-I'm [**Giovanni**](https://www.linkedin.com/in/gdelaluz/), a first-generation college graduate pursuing an M.S. in Data Science (Applied Genomics) @ University of Rochester. 
+I'm [**Giovanni**](https://www.linkedin.com/in/gdelaluz/), a first-generation college graduate pursuing an M.S. in Data Science (Applied Genomics) @ University of Rochester. I earned my B.S. in CS + Bioinformatics @ Cal Poly SLO '26.
 
-I earned my B.S. in CS + Bioinformatics @ Cal Poly SLO '26.
-
-I was a Bioinformatics Researcher at [**@Protean BioDiagnostics**](https://www.proteanbiodx.com/), studying methylation and copy number variation in a lung adenocarcinoma cohort for my senior capstone.
-
-Previously, I conducted research at [**@Cal Poly's Bioinformatics Research Group (BiRG)**](https://lab.birg.dev/), [**@UCR**](https://www1.cs.ucr.edu/), and [**@USC**](https://keck.usc.edu/biostatistics/).
+I was a Bioinformatics Researcher at [**@Protean BioDiagnostics**](https://www.proteanbiodx.com/), studying methylation and copy number variation in a lung adenocarcinoma cohort for my senior capstone. Previously, I conducted research at [**@Cal Poly's Bioinformatics Research Group (BiRG)**](https://lab.birg.dev/), [**@UCR**](https://www1.cs.ucr.edu/), and [**@USC**](https://keck.usc.edu/biostatistics/).
 
 My work focuses on the intersection of software engineering, data science, and molecular biology. To solve complex biological problems, I develop machine learning representations and engineer automation pipelines to analyze large-scale biological datasets. My goal is to accelerate scientific discovery, support the development of novel treatments, and ultimately improve patient outcomes.
 
